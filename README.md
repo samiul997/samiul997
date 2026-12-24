@@ -1,51 +1,25 @@
-# Hi, I'm Samiul 👋  
-### Mechanical Engineering Student | CAD • FEA • CFD • Automation | Germany Scholarship Aspirant  
+# Samiul Islam
+**Mechanical engineering student · World University of Bangladesh · Dhaka**
 
-I am a Mechanical Engineering undergraduate with a strong interest in CAD modeling, structural analysis, fluid simulation and smart automation systems.  
-My goal is to build practical engineering projects and pursue advanced studies and research opportunities in Germany.
+[Explore my portfolio](https://samiul997.github.io/) · [Email me](mailto:bdmdsamiul@gmail.com) · [LinkedIn](https://www.linkedin.com/in/samiulislam-mechanical/)
 
----
+I design mechanical assemblies and build sensor-controlled prototypes. My thesis explores a computer vision problem: how can a detection system tell a drone from a bird?
 
-## 🔧 Skills & Tools  
-- **CAD & Design:** SolidWorks, Fusion 360  
-- **Simulation:** ANSYS (FEA/CFD), SolidWorks Simulation  
-- **Programming:** MATLAB, Python (basic), Arduino, ESP32  
-- **Engineering Areas:** Mechanics of Materials, Fluid Mechanics, Thermodynamics  
-- **Interests:** Robotics, Mechatronics, Industry 4.0
+## Selected work
 
----
+| Project | Engineering focus | Tools |
+| --- | --- | --- |
+| [Drone and bird classification](https://samiul997.github.io/#drone) | Detecting and distinguishing objects in camera images | Python, YOLOv8, OpenCV, Arduino |
+| [Smart dustbin](https://samiul997.github.io/#dustbin) | Translating a distance reading into lid movement | Arduino, ultrasonic sensor, servo |
+| [Automatic plant watering](https://samiul997.github.io/#watering) | Using soil moisture feedback to control a pump | ESP32, moisture sensor |
+| [Mechanical gripper](https://samiul997.github.io/#cad) | Modeling components and their motion in an assembly | SOLIDWORKS |
 
-## 📌 Featured Projects  
-### 🔹 Smart Dustbin using Arduino  
-Automation-based waste management system using ultrasonic sensor and servo motor.
+## Design and analysis
 
-### 🔹 Automatic Plant Watering System (ESP32 + IoT)  
-Soil moisture detection and pump control system.
+- **CAD** — SOLIDWORKS, Fusion 360 and AutoCAD. My practice includes gearboxes, robotic arms and mechanical assemblies.
+- **Simulation** — ANSYS and SOLIDWORKS Simulation. I’m studying how mesh resolution and boundary conditions influence structural and fluid analyses.
+- **Automation** — Arduino and ESP32. My other project interests include smoke and temperature sensing for fire alarms.
 
-### 🔹 Fire Detection & Alarm System  
-Temperature & smoke-based early-warning system for household/industrial safety.
+## Research interests
 
-### 🔹 SolidWorks CAD Models  
-Gearbox, robotic arm, mechanical assemblies & real-world mechanisms.
-
-### 🔹 ANSYS Analysis  
-Structural & fluid simulation studies with boundary conditions, meshing & results.
-
----
-
-## 🎯 Current Focus  
-- Building a strong CAD + Simulation portfolio  
-- Learning advanced FEA & CFD techniques  
-- Improving MATLAB & Python for engineering analysis  
-- Preparing for Master's & DAAD scholarship opportunities in Germany  
-- Publishing engineering projects consistently on GitHub  
-
----
-
-## 📫 Connect with Me  
-- **LinkedIn:** https://www.linkedin.com/in/samiul-islam1122  
-- **Email:** bdmdsamiul@gmail.com  
-
----
-
-⭐ *Always learning. Always improving.*
+I’m developing my MATLAB and Python skills for engineering analysis and preparing for graduate study in Germany. My interests include mechanics of materials, fluid dynamics, mechatronics and industrial automation.
