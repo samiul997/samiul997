@@ -1,4 +1,4 @@
-<img src="assets/mechanical.webp" width="100%" alt="Samiul Islam — Mechanical Engineering">
+<img src="assets/turbofan.webp" width="100%" alt="Samiul Islam — Mechanical Engineering">
 
 <p align="center">
   <a href="https://samiul997.github.io/"><img src="assets/portfolio.svg" height="32" alt="Portfolio"></a>
