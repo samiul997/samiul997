@@ -6,7 +6,7 @@
   <a href="mailto:bdmdsamiul@gmail.com"><img src="assets/email.svg" height="32" alt="Email"></a>
 </p>
 
-**Mechanical Engineering Undergraduate** · World University of Bangladesh · Dhaka
+**B.Sc. in Mechanical Engineering** · World University of Bangladesh · Dhaka
 
 My engineering work focuses on mechanical design, simulation and automation. Recent projects include a gripper assembly modeled in SOLIDWORKS and a computer vision system for drone detection.
 
