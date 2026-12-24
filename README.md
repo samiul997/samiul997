@@ -1,32 +1,45 @@
-# Samiul Islam
+<img src="assets/banner.webp" width="100%" alt="Samiul Islam — Mechanical Engineering">
 
-**Mechanical Engineering · CAD & Automation**  
-World University of Bangladesh · Dhaka, Bangladesh
+<p align="center">
+  <a href="https://samiul997.github.io/"><img src="assets/portfolio.svg" height="32" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/samiulislam-mechanical/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn"></a>
+  <a href="mailto:bdmdsamiul@gmail.com"><img src="assets/email.svg" height="32" alt="Email"></a>
+</p>
 
-[Portfolio](https://samiul997.github.io/) · [Email](mailto:bdmdsamiul@gmail.com) · [LinkedIn](https://www.linkedin.com/in/samiulislam-mechanical/)
+**Mechanical engineering undergraduate at World University of Bangladesh** · Dhaka, Bangladesh
+
+I work on mechanical design and automation. In SOLIDWORKS, I model how parts move together. On the workbench, I use Arduino and ESP32 boards to connect sensors to motors and alarms.
 
 ## Undergraduate research
 
-**[Drone and Bird Classification](https://samiul997.github.io/#drone)**
+### [Drone Detection and Classification](https://samiul997.github.io/#drone)
 
-The thesis investigates how computer vision can distinguish drones from birds in camera footage. The Python application uses OpenCV to process individual frames and YOLOv8 to locate and classify each object.
+My thesis explores how to distinguish drones from birds in video footage. The application uses OpenCV to process each frame and YOLOv8 to locate and classify objects.
 
-## Engineering projects
+## Selected projects
 
-| Project | Design focus | Tools and components |
-| --- | --- | --- |
-| [Mechanical Gripper](https://samiul997.github.io/#cad) | Linkage geometry and jaw movement | SOLIDWORKS |
-| [Automated Irrigation System](https://samiul997.github.io/#watering) | Pump control based on soil moisture | Moisture sensor, microcontroller, pump |
-| [Touchless Waste Bin](https://samiul997.github.io/#dustbin) | Proximity sensing and lid actuation | Arduino, ultrasonic sensor, servo motor |
-| [Fire Detection and Alarm System](https://samiul997.github.io/#fire) | Flame detection, status display and audible alerts | Arduino Uno, flame sensor, 16×2 LCD, buzzer |
+**[Mechanical Gripper](https://samiul997.github.io/#cad)**  
+Modeled the jaws, links and pivot joints in SOLIDWORKS to study how the gripper opens and closes.
 
-## Technical background
+**[Fire Detection and Alarm System](https://samiul997.github.io/#fire)**  
+Built an Arduino Uno prototype that sounds a buzzer when it detects a flame and displays the alarm status on a 16×2 LCD.
 
-- **Mechanical design** — 3D parts, assemblies and engineering drawings in SOLIDWORKS, AutoCAD and Fusion 360.
-- **Simulation** — Fundamentals of structural and fluid analysis in ANSYS and structural analysis in SOLIDWORKS Simulation.
-- **Embedded systems** — Sensor integration, actuator control and prototype testing with Arduino and ESP32.
-- **Programming** — Python for image processing and introductory MATLAB for engineering analysis.
+**[Automatic Plant Watering System](https://samiul997.github.io/#watering)**  
+Used soil moisture readings to control a water pump, so the plant receives water when the soil dries out.
 
-## Research interests
+**[Smart Dustbin](https://samiul997.github.io/#dustbin)**  
+Connected an ultrasonic sensor to an Arduino so a servo opens the lid as a hand approaches.
 
-Mechanism design, computational fluid dynamics, robotics and mechatronics, with plans to pursue graduate study in Germany.
+## Engineering tools
+
+<img src="assets/tools.svg" width="660" alt="AutoCAD, Ansys, Arduino, ESP32, Python and OpenCV">
+
+- **Design** — SOLIDWORKS, AutoCAD and Fusion 360 for parts, assemblies and engineering drawings.
+- **Simulation** — Introductory structural and fluid analysis in ANSYS and structural analysis in SOLIDWORKS Simulation.
+- **Programming** — Python for image processing and basic MATLAB for engineering calculations.
+
+My graduate study interests include mechanism design, computational fluid dynamics and mechatronics. I plan to pursue a master’s degree in Germany.
+
+---
+
+[Public repositories](https://github.com/samiul997?tab=repositories) · [Contribution graph](https://github.com/samiul997?tab=overview#year-list-container) · [Portfolio statistics](https://github.com/samiul997/samiul997.github.io/graphs/contributors)
