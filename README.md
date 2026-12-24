@@ -8,11 +8,11 @@
 
 **B.Sc. in Mechanical Engineering** · World University of Bangladesh · Dhaka
 
-Mechanical Engineering graduate with hands-on experience in industrial manufacturing, production processes, and quality control. Skilled in CAD modeling and mechanical design, with a focus on product development, industrial automation, and engineering simulation. Research interests include Computational Fluid Dynamics (CFD) and Finite Element Analysis (FEA).
+Mechanical Engineering graduate with practical industrial manufacturing experience and a focus on CAD modeling, mechanical design, product development, and machine maintenance. Interests include industrial automation and engineering simulation, particularly CFD and FEA.
 
 ## Design portfolio
 
-[AutoCAD gallery — 15 engineering drawings](https://samiul997.github.io/#gallery) · [Download CAD portfolio (PDF)](https://samiul997.github.io/Samiul-Mechanical-Design-Portfolio.pdf) · [Public CV (PDF)](https://samiul997.github.io/Samiul-Islam-CV.pdf)
+[AutoCAD gallery — 15 engineering drawings](https://samiul997.github.io/#gallery) · [Download CAD portfolio (PDF)](https://samiul997.github.io/Samiul-Mechanical-Design-Portfolio.pdf) · [Public CV (PDF)](https://samiul997.github.io/Samiul-Islam-CV.pdf?v=launch-20261225)
 
 Machine components, mechanical assemblies, fittings and tooling, presented through dimensioned practice drawings.
 
@@ -54,10 +54,10 @@ Designed a touchless lid mechanism that uses ultrasonic distance readings to con
 AutoCAD mechanical drafting, drawing interpretation and part modeling. Continuing development in SOLIDWORKS and Fusion 360.
 
 **Programming and automation**  
-Python for image processing, MATLAB for engineering calculations and microcontrollers for sensor integration and motion control.
+Python and OpenCV for computer vision, with microcontrollers for sensor integration and motion control.
 
 **Learning goal**  
-ANSYS, CFD and FEA for structural analysis and fluid flow simulation.
+ANSYS, CFD, FEA and MATLAB/Simulink for engineering simulation and numerical analysis.
 
 ## Engineering interests
 
