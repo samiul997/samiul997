@@ -1,4 +1,4 @@
-<img src="assets/banner.webp" width="100%" alt="Samiul Islam — Mechanical Engineering">
+<img src="assets/mechanical.webp" width="100%" alt="Samiul Islam — Mechanical Engineering">
 
 <p align="center">
   <a href="https://samiul997.github.io/"><img src="assets/portfolio.svg" height="32" alt="Portfolio"></a>
@@ -6,15 +6,15 @@
   <a href="mailto:bdmdsamiul@gmail.com"><img src="assets/email.svg" height="32" alt="Email"></a>
 </p>
 
-**Mechanical engineering undergraduate at World University of Bangladesh** · Dhaka, Bangladesh
+**Mechanical Engineering Undergraduate** · World University of Bangladesh · Dhaka
 
-I work on mechanical design and automation. In SOLIDWORKS, I model how parts move together. On the workbench, I use Arduino and ESP32 boards to connect sensors to motors and alarms.
+My engineering work focuses on mechanical design, simulation and automation. Recent projects include a gripper assembly modeled in SOLIDWORKS and a computer vision system for drone detection.
 
 ## Undergraduate research
 
 ### [Drone Detection and Classification](https://samiul997.github.io/#drone)
 
-My thesis explores how to distinguish drones from birds in video footage. The application uses OpenCV to process each frame and YOLOv8 to locate and classify objects.
+To distinguish drones from birds in flight, the detection system processes video frames with OpenCV and uses YOLOv8 to locate and classify each object.
 
 ## Selected projects
 
@@ -22,23 +22,30 @@ My thesis explores how to distinguish drones from birds in video footage. The ap
 Modeled the jaws, links and pivot joints in SOLIDWORKS to study how the gripper opens and closes.
 
 **[Fire Detection and Alarm System](https://samiul997.github.io/#fire)**  
-Built an Arduino Uno prototype that sounds a buzzer when it detects a flame and displays the alarm status on a 16×2 LCD.
+Integrated a flame sensor, buzzer and 16×2 status display into a single alarm prototype.
 
 **[Automatic Plant Watering System](https://samiul997.github.io/#watering)**  
-Used soil moisture readings to control a water pump, so the plant receives water when the soil dries out.
+Automated pump control using soil moisture readings to determine when plants need water.
 
 **[Smart Dustbin](https://samiul997.github.io/#dustbin)**  
-Connected an ultrasonic sensor to an Arduino so a servo opens the lid as a hand approaches.
+Designed a touchless lid mechanism that uses ultrasonic distance readings to control a servo motor.
 
 ## Engineering tools
 
-<img src="assets/tools.svg" width="660" alt="AutoCAD, Ansys, Arduino, ESP32, Python and OpenCV">
+<p>
+  <img src="assets/design-tools.svg" width="344" alt="SOLIDWORKS, AutoCAD, ANSYS and Fusion 360">
+  <img src="assets/lab-tools.svg" width="344" alt="Python, OpenCV, Arduino and ESP32">
+</p>
 
-- **Design** — SOLIDWORKS, AutoCAD and Fusion 360 for parts, assemblies and engineering drawings.
-- **Simulation** — Introductory structural and fluid analysis in ANSYS and structural analysis in SOLIDWORKS Simulation.
-- **Programming** — Python for image processing and basic MATLAB for engineering calculations.
+**CAD and simulation**  
+Part modeling, assembly design and engineering drawings, with foundational experience in structural analysis and computational fluid dynamics.
 
-My graduate study interests include mechanism design, computational fluid dynamics and mechatronics. I plan to pursue a master’s degree in Germany.
+**Programming and automation**  
+Python for image processing, MATLAB for engineering calculations and microcontrollers for sensor integration and motion control.
+
+## Graduate interests
+
+Mechanism design, fluid dynamics and mechatronics are my areas of interest for graduate study in Germany.
 
 ---
 
