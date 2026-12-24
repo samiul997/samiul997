@@ -25,9 +25,9 @@ Machine components, mechanical assemblies, fittings and tooling, presented throu
 
 ## Undergraduate research
 
-### [Drone Detection and Classification](https://samiul997.github.io/#drone)
+### [Autonomous Real-Time Drone Detection and Classification System Using Deep Learning](https://samiul997.github.io/#drone)
 
-To distinguish drones from birds in flight, the detection system processes video frames with OpenCV and uses YOLOv8 to locate and classify each object.
+The undergraduate thesis combines a proposed mechanical assembly with computer vision using Python, OpenCV and YOLOv8. [View the mechanical design sheet](https://samiul997.github.io/thesis-mechanical-design.webp).
 
 ## Selected projects
 
