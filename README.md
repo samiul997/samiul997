@@ -21,7 +21,7 @@ Machine components, mechanical assemblies, fittings and tooling, presented throu
 - **Leadership & Excellence Award** — World University of Bangladesh, recognition for service as Class Representative (CR).
 - **Fire Fighting, Fire Prevention, Rescue & First Aid** — Bangladesh Fire Service & Civil Defence, training completed October 2023.
 
-[View certificates and achievements](https://samiul997.github.io/#achievements)
+[Certificates](https://samiul997.github.io/#certificates) · [Achievements](https://samiul997.github.io/#achievements)
 
 ## Undergraduate research
 
