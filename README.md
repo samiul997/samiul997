@@ -12,13 +12,14 @@ I design mechanical assemblies and build sensor-controlled prototypes. My thesis
 | [Drone and bird classification](https://samiul997.github.io/#drone) | Detecting and distinguishing objects in camera images | Python, YOLOv8, OpenCV, Arduino |
 | [Smart dustbin](https://samiul997.github.io/#dustbin) | Translating a distance reading into lid movement | Arduino, ultrasonic sensor, servo |
 | [Automatic plant watering](https://samiul997.github.io/#watering) | Using soil moisture feedback to control a pump | ESP32, moisture sensor |
+| [Fire Detection and Alarming System](https://samiul997.github.io/#fire) | Triggering an early warning when sensor readings indicate a possible fire | Smoke and temperature sensors, alarm |
 | [Mechanical gripper](https://samiul997.github.io/#cad) | Modeling components and their motion in an assembly | SOLIDWORKS |
 
 ## Design and analysis
 
 - **CAD** — SOLIDWORKS, Fusion 360 and AutoCAD. My practice includes gearboxes, robotic arms and mechanical assemblies.
 - **Simulation** — ANSYS and SOLIDWORKS Simulation. I’m studying how mesh resolution and boundary conditions influence structural and fluid analyses.
-- **Automation** — Arduino and ESP32. My other project interests include smoke and temperature sensing for fire alarms.
+- **Automation** — Arduino and ESP32. I use sensors to control actuators and trigger alerts.
 
 ## Research interests
 
