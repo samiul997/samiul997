@@ -33,15 +33,18 @@ Designed a touchless lid mechanism that uses ultrasonic distance readings to con
 ## Engineering tools
 
 <p>
-  <img src="assets/design-tools.svg" width="344" alt="SOLIDWORKS, AutoCAD, ANSYS and Fusion 360">
+  <img src="assets/design-tools.svg" width="258" alt="SOLIDWORKS, AutoCAD and Fusion 360">
   <img src="assets/lab-tools.svg" width="344" alt="Python, OpenCV, Arduino and ESP32">
 </p>
 
-**CAD and simulation**  
-Part modeling, assembly design and engineering drawings, with foundational experience in structural analysis and computational fluid dynamics.
+**Mechanical design**  
+Part modeling, assembly design and dimensioned engineering drawings.
 
 **Programming and automation**  
 Python for image processing, MATLAB for engineering calculations and microcontrollers for sensor integration and motion control.
+
+**Learning goal**  
+Learn to use ANSYS for structural analysis and fluid flow simulation.
 
 ## Graduate interests
 
