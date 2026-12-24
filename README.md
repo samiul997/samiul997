@@ -8,7 +8,7 @@
 
 **B.Sc. in Mechanical Engineering** · World University of Bangladesh · Dhaka
 
-My engineering work focuses on mechanical design, simulation and automation. Recent projects include a gripper assembly modeled in SOLIDWORKS and a computer vision system for drone detection.
+Mechanical Engineering graduate with hands-on experience in industrial manufacturing, production processes, and quality control. Skilled in CAD modeling and mechanical design, with a focus on product development, industrial automation, and engineering simulation. Research interests include Computational Fluid Dynamics (CFD) and Finite Element Analysis (FEA).
 
 ## Undergraduate research
 
