@@ -1,26 +1,32 @@
 # Samiul Islam
-**Mechanical engineering student · World University of Bangladesh · Dhaka**
 
-[Explore my portfolio](https://samiul997.github.io/) · [Email me](mailto:bdmdsamiul@gmail.com) · [LinkedIn](https://www.linkedin.com/in/samiulislam-mechanical/)
+**Mechanical Engineering · CAD & Automation**  
+World University of Bangladesh · Dhaka, Bangladesh
 
-I design mechanical assemblies and build prototypes that use sensor feedback to control motors, pumps and alarms. My undergraduate thesis uses YOLOv8 and OpenCV to distinguish drones from birds in camera images.
+[Portfolio](https://samiul997.github.io/) · [Email](mailto:bdmdsamiul@gmail.com) · [LinkedIn](https://www.linkedin.com/in/samiulislam-mechanical/)
 
-## Selected engineering projects
+## Undergraduate research
 
-| Project | Engineering focus | Tools and components |
+**[Drone and Bird Classification](https://samiul997.github.io/#drone)**
+
+The thesis investigates how computer vision can distinguish drones from birds in camera footage. The Python application uses OpenCV to process individual frames and YOLOv8 to locate and classify each object.
+
+## Engineering projects
+
+| Project | Design focus | Tools and components |
 | --- | --- | --- |
-| [Drone Detection and Classification](https://samiul997.github.io/#drone) | Distinguishing drones from birds in camera images | Python, YOLOv8, OpenCV, Arduino |
-| [Smart Dustbin](https://samiul997.github.io/#dustbin) | Opening the lid in response to a nearby hand | Arduino, ultrasonic sensor, servo motor |
-| [Automatic Plant Watering System](https://samiul997.github.io/#watering) | Controlling irrigation using soil moisture readings | Soil moisture sensor, microcontroller, water pump |
-| [Mechanical Gripper](https://samiul997.github.io/#cad) | Modeling the links and jaws of a mechanical gripper | SOLIDWORKS, assembly modeling |
-| [Fire Detection and Alarm System](https://samiul997.github.io/#fire) | Combining flame detection with audible and visual alerts | Arduino Uno, flame sensor, 16×2 LCD, buzzer |
+| [Mechanical Gripper](https://samiul997.github.io/#cad) | Linkage geometry and jaw movement | SOLIDWORKS |
+| [Automated Irrigation System](https://samiul997.github.io/#watering) | Pump control based on soil moisture | Moisture sensor, microcontroller, pump |
+| [Touchless Waste Bin](https://samiul997.github.io/#dustbin) | Proximity sensing and lid actuation | Arduino, ultrasonic sensor, servo motor |
+| [Fire Detection and Alarm System](https://samiul997.github.io/#fire) | Flame detection, status display and audible alerts | Arduino Uno, flame sensor, 16×2 LCD, buzzer |
 
-## Technical skills
+## Technical background
 
-- **Mechanical design** — Part modeling, assembly design and engineering drawings in SOLIDWORKS, AutoCAD and Fusion 360.
-- **Engineering analysis** — Introductory structural and fluid analysis in ANSYS and structural simulation in SOLIDWORKS Simulation.
+- **Mechanical design** — 3D parts, assemblies and engineering drawings in SOLIDWORKS, AutoCAD and Fusion 360.
+- **Simulation** — Fundamentals of structural and fluid analysis in ANSYS and structural analysis in SOLIDWORKS Simulation.
 - **Embedded systems** — Sensor integration, actuator control and prototype testing with Arduino and ESP32.
+- **Programming** — Python for image processing and introductory MATLAB for engineering analysis.
 
 ## Research interests
 
-My interests include computational fluid dynamics, mechanics of materials and mechatronics. I’m developing my MATLAB and Python skills for engineering analysis as I prepare for graduate study in Germany.
+Mechanism design, computational fluid dynamics, robotics and mechatronics, with plans to pursue graduate study in Germany.
